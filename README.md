@@ -4,6 +4,10 @@
 
 Should you leave before lunch or after dinner? RouteWindow compares the weather you could encounter on the way. Pick two departure times and follow the same route on a map. Each marker shows when you would reach that point and which forecast hour the comparison used.
 
+![RouteWindow journey planner with origin, destination, and departure-time fields](docs/formcheck.png)
+
+Start with the recorded journey below to explore a credential-free comparison, or configure live comparisons after setup. Choose two departure times for the same route, then inspect the weather along the route on the map and chart.
+
 [Quackathon submission](docs/SUBMISSION.md) · [Demo script](docs/DEMO_SCRIPT.md) · [Produck validation](docs/ROUTEWINDOW_API_VALIDATION.md) · [Test report](docs/TEST_REPORT.md)
 
 ## Try the recorded journey
