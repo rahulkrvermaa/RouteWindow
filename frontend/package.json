@@ -1,0 +1,37 @@
+{
+  "name": "routewindow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint src",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5",
+    "lucide-react": "latest",
+    "recharts": "^3",
+    "@fontsource-variable/inter": "latest",
+    "@fontsource-variable/manrope": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/leaflet": "latest",
+    "vite": "^7",
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "typescript": "~5.9",
+    "vitest": "^4",
+    "jsdom": "latest",
+    "@testing-library/react": "latest",
+    "eslint": "^9",
+    "typescript-eslint": "^8",
+    "prettier": "^3"
+  }
+}

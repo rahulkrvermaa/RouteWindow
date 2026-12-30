@@ -1,0 +1,32 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+node_modules/
+dist/
+.validation/
+.ruff_cache/
+.pytest_cache/
+
+# Machine-local credentials and editor state
+*.pem
+*.p12
+*.pfx
+*.key
+.npmrc
+.pypirc
+.vscode/
+.idea/
+*.log
+*.sqlite*
+*.db
+Thumbs.db
+.DS_Store
+
+# Exported journeys and raw recordings may contain private locations
+RouteWindow-*.json
+RouteWindow*.pdf
+*.mp4
+*.mov
+*.webm
+*.mkv
